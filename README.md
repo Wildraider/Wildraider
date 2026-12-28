@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./bifrjost-banner.png" alt="Bifrjost Systems Inc." width="100%">
+
 # Hi! I'm Dave
 
 **Product Owner at [JobBC](https://jobbc.com) SaaS and Beautymaker CRM**
@@ -12,6 +14,15 @@ I come from QA, so nothing ships until it works.
 </div>
 
 ### Languages & tools
+
+**JobBC is built with**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-24406e?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-24406e?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24406e?style=flat-square&logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-24406e?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24406e?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24406e?style=flat-square&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-24406e?style=flat-square&logo=docker&logoColor=white)
 
 **Code**<br>
 ![JavaScript](https://img.shields.io/badge/JavaScript-24406e?style=flat-square&logo=javascript&logoColor=white)
